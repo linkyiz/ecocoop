@@ -1,0 +1,17 @@
+{
+  "name": "landingpage-ecocoop",
+  "version": "1.0.0",
+  "description": "Landing Page oficial da EcoCoop - Energia limpa e renovável (EcoPower)",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "landing-page",
+    "ecocoop",
+    "ecopower",
+    "solar"
+  ],
+  "author": "EcoCoop",
+  "license": "MIT"
+}
