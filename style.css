@@ -183,30 +183,37 @@ main{max-width:2400px;margin:0 auto;overflow:hidden}
   .nav__logo img{height:3.2rem}
   .nav__cta{padding:1rem 2.2rem;font-size:1.7rem}
 
-  .hero{height:128rem}
-  .hero__green{height:104rem}
-  .hero__clouds{left:-6rem;top:6rem;width:34rem}
-  .hero__logo-s{left:50%;margin-left:-6rem;top:3.6rem;width:12rem;display:none}
-  .hero__txt{left:3rem;right:3rem;width:auto;top:8rem;text-align:center}
-  .hero__logo{width:34rem;margin:0 auto}
-  .hero h1{font-size:3rem;margin-top:2.4rem}
-  .hero h1 b{font-size:4.6rem}
-  .hero p{font-size:2.1rem;margin-top:1.8rem}
-  .hero__swirl{left:2rem;top:50rem;width:46rem}
-  .hero__circle{left:-30rem;top:94rem;width:70rem}
+  .hero{height:152rem}
+  .hero__green{height:124rem}
+  .hero__clouds{left:-8rem;top:44rem;width:38rem;opacity:.3}
+  .hero__logo-s{display:none}
+  .hero__txt{left:3rem;right:3rem;width:auto;top:6rem;text-align:center}
+  .hero__logo{width:33rem;margin:0 auto}
+  .hero h1{font-size:2.9rem;margin-top:4.8rem;line-height:1.2}
+  .hero h1 b{font-size:4.4rem}
+  .hero p{font-size:2rem;margin-top:2rem;line-height:1.35}
+  .hero__swirl{left:50%;margin-left:-28rem;top:54rem;width:56rem}
+  .hero__circle{left:-24rem;top:110rem;width:76rem}
   
-  .hero__kit{left:7rem;top:38rem;width:32rem;height:38.2rem}.hero__glow{left:-4rem;top:34rem;width:46rem;height:46rem}.hero__rays{left:-20rem;top:22rem;width:70rem;height:70rem}.hero__sun{left:42rem;top:96rem}
-  .hero__scene{left:20rem;top:101rem;width:62rem}
+  .hero__kit{left:50%;margin-left:-26rem;top:52rem;width:52rem;height:62.1rem}
+  .hero__glow{left:50%;margin-left:-28rem;top:50rem;width:56rem;height:56rem}
+  .hero__rays{left:50%;margin-left:-36rem;top:44rem;width:72rem;height:72rem}
+  .hero__sun{left:48rem;top:108rem;width:14rem}
+  .hero__scene{left:4rem;top:112rem;width:64rem}
 
-  .como{height:auto;padding:10rem 3rem 0;display:flex;flex-direction:column}
-  .como__txt{position:relative;right:auto;top:auto;width:auto;text-align:center;order:1}
-  .como__txt p{font-size:2rem}
+  .como{height:auto;padding:8rem 3rem 0;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  .como__txt{position:relative;right:auto;top:auto;width:auto;text-align:center;order:1;z-index:3}
+  .como__txt p{font-size:2.05rem;line-height:1.4}
   .como__txt .ln{display:inline}
   .como__txt p .ln{display:inline}
-  .como__build{position:relative!important;left:-3rem!important;top:auto!important;width:70rem!important;order:2;margin-top:4rem}
+  .como__build{position:relative!important;left:-2rem!important;top:auto!important;width:76rem!important;order:2;margin-top:6rem;margin-bottom:0!important;display:block;z-index:1;vertical-align:bottom}
   .como__grid{display:none}
-  .como__plus.p1{left:6rem;top:20rem;width:12rem}.como__plus.p2{left:2rem;top:30rem;width:8rem}.como__plus.p3{left:22rem;top:36rem;width:8rem}
-  .como__plus.p4{left:14rem;top:28rem;width:5rem}.como__plus.p5{left:30rem;top:25rem;width:3.4rem}.como__plus.p6{left:5rem;top:42rem;width:3.4rem}
+  .como__plus.p1{left:6rem;top:48rem;width:10rem;z-index:2}
+  .como__plus.p2{left:2rem;top:62rem;width:7rem;z-index:2}
+  .como__plus.p3{left:auto;right:6rem;top:50rem;width:8rem;z-index:2}
+  .como__plus.p4{display:none}
+  .como__plus.p5{display:none}
+  .como__plus.p6{display:none}
 
   .quem{height:auto;padding:9rem 3rem}
   .cards{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;margin-top:5rem}
@@ -216,11 +223,14 @@ main{max-width:2400px;margin:0 auto;overflow:hidden}
   .cards__note{position:relative;left:auto;top:auto;width:auto;grid-column:1/-1;font-size:2rem;text-align:center}
 
   .split__in{grid-template-columns:1fr;height:auto}
-  .split__l,.split__r{padding:8rem 4rem}
-  .split__l h2{width:auto;margin:0}
+  .split__l,.split__r{padding:8rem 3.5rem}
+  .split__l h2{width:auto;margin:0 auto;text-align:center}
   .split h2{font-size:4.2rem}
-  .split__l li{font-size:2.1rem}
-  .split__r p{font-size:2rem;margin-top:4rem}
+  .split__l ul{margin-top:5rem;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .split__l li{font-size:2.15rem;margin-bottom:2.6rem;display:block;text-align:center;max-width:92%;line-height:1.35}
+  .split__l li::before{content:"- "}
+  .split__r h2{text-align:center}
+  .split__r p{font-size:2.05rem;margin:3.5rem auto 0;max-width:56rem;text-align:center;text-wrap:balance;line-height:1.45}
   .split__r .btn{width:100%;font-size:2.4rem;margin-top:4rem}
 
   .forms{grid-template-columns:1fr;height:auto;padding:9rem 3rem;row-gap:9rem}
