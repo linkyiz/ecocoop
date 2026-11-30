@@ -253,11 +253,11 @@ main{max-width:2400px;margin:0 auto;overflow:hidden}
   .foot__logos img:first-child{width:28rem}.foot__logos img:last-child{width:22rem}
 
   /* Edital Mobile */
-  .edital-card{right:1.5rem!important;bottom:1.5rem!important;left:1.5rem!important;width:auto!important;max-width:none!important;padding:2rem!important;border-radius:2rem!important}
+  .edital-card{right:1.5rem!important;bottom:calc(1.5rem + env(safe-area-inset-bottom, 0px))!important;left:1.5rem!important;width:auto!important;max-width:none!important;padding:2.2rem 2.4rem!important;border-radius:2.2rem!important;z-index:9999!important}
   .edital-card__title{font-size:2.2rem!important}
   .edital-card__desc{font-size:1.8rem!important}
   .edital-card__btn{height:6.5rem!important;font-size:2rem!important}
-  .edital-modal{width:96vw!important;max-height:94vh!important;border-radius:2.2rem!important}
+  .edital-modal{width:96vw!important;max-height:94vh!important;border-radius:2.2rem!important}.edital-modal-overlay{z-index:10000!important}
   .edital-modal__header{padding:1.6rem 2rem!important}
   .edital-modal__tag{font-size:1.4rem!important}
   .edital-modal__body{padding:2.5rem 2rem!important}
@@ -274,14 +274,14 @@ main{max-width:2400px;margin:0 auto;overflow:hidden}
 }
 
 /* ===== POPUP EDITAL CONVOCAÇÃO ===== */
-.edital-card{position:fixed;right:3rem;bottom:3rem;z-index:95;width:44rem;max-width:calc(100vw - 4rem);
+.edital-card{position:fixed;right:3rem;bottom:3rem;z-index:9999;width:44rem;max-width:calc(100vw - 4rem);
   background:rgba(255,255,255,.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
   border-radius:2.4rem;padding:2.4rem 2.6rem;border:1px solid rgba(0,179,49,.25);
   box-shadow:0 1.6rem 4.5rem rgba(0,0,0,.14),0 0 0 1px rgba(255,255,255,.8) inset;
   transition:transform .55s var(--ease),box-shadow .4s var(--ease),opacity .5s,border-color .3s;
   will-change:transform,opacity;opacity:0;transform:translateY(120%) scale(.92);pointer-events:none}
-.edital-card.is-visible{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
-.edital-card.is-dismissed{opacity:0;transform:translateY(120%) scale(.9);pointer-events:none}
+.edital-card.is-visible{opacity:1!important;transform:translateY(0) scale(1)!important;pointer-events:auto!important}
+.edital-card.is-dismissed{opacity:0!important;transform:translateY(120%) scale(.9)!important;pointer-events:none!important}
 .edital-card:hover{box-shadow:0 2rem 5rem rgba(0,179,49,.22);border-color:var(--g)}
 
 .edital-card__badge{display:inline-flex;align-items:center;gap:.8rem;padding:.4rem 1.2rem;border-radius:99rem;
@@ -307,7 +307,7 @@ main{max-width:2400px;margin:0 auto;overflow:hidden}
 .edital-card__btn:hover svg{transform:translateX(.4rem)}
 
 /* Modal Overlay & Dialog */
-.edital-modal-overlay{position:fixed;inset:0;z-index:120;background:rgba(15,28,34,.72);
+.edital-modal-overlay{position:fixed;inset:0;z-index:10000;background:rgba(15,28,34,.72);
   backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:center;
   padding:2rem;opacity:0;pointer-events:none;transition:opacity .45s var(--ease)}
 .edital-modal-overlay.is-open{opacity:1;pointer-events:auto}

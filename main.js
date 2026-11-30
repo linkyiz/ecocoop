@@ -190,12 +190,21 @@ const editalModalClose = document.getElementById('editalModalClose');
 const editalModalDismiss = document.getElementById('editalModalDismiss');
 
 if (editalCard && editalModalOverlay) {
-  // Show card after 2.4s if not dismissed in session
-  if (!sessionStorage.getItem('editalDismissed')) {
-    setTimeout(() => {
-      editalCard.classList.add('is-visible');
-    }, 2400);
-  }
+  let isShown = false;
+  const showCard = () => {
+    if (isShown) return;
+    isShown = true;
+    editalCard.classList.remove('is-dismissed');
+    editalCard.classList.add('is-visible');
+  };
+
+  // Reveal smoothly after 1.2s on page load
+  setTimeout(showCard, 1200);
+
+  // Or immediately when the user starts scrolling
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 30) showCard();
+  }, { passive: true });
 
   // Dismiss card
   if (editalCloseBtn) {
@@ -203,7 +212,6 @@ if (editalCard && editalModalOverlay) {
       e.stopPropagation();
       editalCard.classList.remove('is-visible');
       editalCard.classList.add('is-dismissed');
-      sessionStorage.setItem('editalDismissed', '1');
     });
   }
 
